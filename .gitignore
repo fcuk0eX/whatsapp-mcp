@@ -1,3 +1,14 @@
 *.db
 claude_desktop_config.json
 whatsapp.log
+# >>> local artifacts (added 20261230T131241Z) >>>
+# Local WhatsApp database, compiled binary, logs and backups. Never commit these.
+*.db
+*.db.*
+whatsapp-bridge/whatsapp-bridge
+*.bin
+*.log
+*.bak
+*.quotebak
+# <<< local artifacts <<<
+
